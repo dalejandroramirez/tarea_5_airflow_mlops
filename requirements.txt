@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+apache-airflow
+psycopg2-binary
+joblib
